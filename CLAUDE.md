@@ -43,8 +43,8 @@ alertes ne sonnaient pas sur iPhone.
 ## Workflow quand l'utilisateur demande d'ajouter / modifier / supprimer (en français)
 1. S'il manque une info (date, heure, durée, journée entière ou non, alerte), **poser la question avant**.
 2. Modifier `events.yaml` (nouvel `id` unique pour un ajout ; garder l'`id` pour une modif ;
-   mettre `dtstamp` à maintenant). Si un événement de la référence v8 est modifié ou
-   supprimé volontairement, ajouter son UID à `EXPECTED_CHANGES` dans le test.
+   mettre `dtstamp` à maintenant). Dans le test, ajouter l'UID d'un événement de la référence v8
+   à `EXPECTED_CHANGES` s'il est modifié, à `EXPECTED_REMOVALS` s'il est supprimé volontairement.
 3. Lancer le build puis les tests ; tout doit passer.
 4. Montrer un résumé avant/après à l'utilisateur.
 5. Commit au message clair en français, `git push origin main`, puis vérifier l'URL raw

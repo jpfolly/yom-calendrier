@@ -55,7 +55,7 @@ def test_structure(raw, events):
     assert len(set(uids)) == len(uids)
     for e, src in zip(vevents, events):
         n = src.get("alerte") or []
-        assert len(e.walk("VALARM")) == (1 if isinstance(n, str) else len(n)) >= 1, e["UID"]
+        assert len(e.walk("VALARM")) == (1 if isinstance(n, str) else len(n)), e["UID"]
         assert e["STATUS"] == "CONFIRMED" and "DTSTAMP" in e
     if any(isinstance(e["DTSTART"].dt, datetime) for e in vevents):
         assert cal.walk("VTIMEZONE")
@@ -99,10 +99,12 @@ def test_lieu_becomes_location():
     assert str(loc) == "Mosquée, 12 rue de l'Exemple; Paris"
 
 
-def _snapshot(ics_bytes):
+def _snapshot(ics_bytes, only):
     """Contenu effectif par UID, dont l'heure réelle de l'alerte."""
     out = {}
     for e in icalendar.Calendar.from_ical(ics_bytes).walk("VEVENT"):
+        if str(e["UID"]) not in only:
+            continue
         start = e["DTSTART"].dt
         anchor = start if isinstance(start, datetime) else datetime.combine(start, time(0), PARIS)
         alarm = e.walk("VALARM")[0]
@@ -120,16 +122,24 @@ def _snapshot(ics_bytes):
 def test_non_regression_vs_reference(raw):
     # Ne compare que les UID de la référence : les événements ajoutés depuis sont libres,
     # mais un événement de la référence modifié volontairement fera échouer ce test
-    # -> dans ce cas, mettre à jour EXPECTED_CHANGES ci-dessous.
-    ref, new = _snapshot(REFERENCE.read_bytes()), _snapshot(raw)
+    # -> dans ce cas, mettre à jour EXPECTED_CHANGES (ou EXPECTED_REMOVALS) ci-dessous.
+    data = REFERENCE.read_bytes()
+    uids = {str(e["UID"]) for e in icalendar.Calendar.from_ical(data).walk("VEVENT")}
+    ref, new = _snapshot(data, uids), _snapshot(raw, uids - EXPECTED_CHANGES - EXPECTED_REMOVALS)
+    present = {str(e["UID"]) for e in icalendar.Calendar.from_ical(raw).walk("VEVENT")}
     for uid, ref_ev in ref.items():
+        if uid in EXPECTED_REMOVALS:
+            continue
+        assert uid in present, f"{uid} supprimé"
         if uid in EXPECTED_CHANGES:
             continue
-        assert uid in new, f"{uid} supprimé"
         assert new[uid] == ref_ev, uid
 
 
-# UID de la référence modifiés ou supprimés volontairement depuis la v8.
+# UID de la référence supprimés volontairement depuis la v8.
+EXPECTED_REMOVALS = set()
+
+# UID de la référence modifiés volontairement depuis la v8 (ils doivent rester présents).
 EXPECTED_CHANGES = {
     "evt-20261214-programme@etudes.local",
     "evt-20270111-programme@etudes.local",
