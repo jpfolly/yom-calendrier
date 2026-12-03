@@ -71,8 +71,8 @@ Quand il dit « traite les rappels en attente » :
 ## Modèle « Jours Blancs » (à reproduire à l'identique)
 Journée entière, catégorie `Jours Blancs`, `id: evt-AAAAMMJJ-jours-blancs@etudes.local`,
 titre `Jours Blancs : Jeûnez !`, description `« Jeûner trois jours de chaque mois équivaut à
-jeûner toute l'année. » AL-BUKHARI`, `alerte: veille 15:00`,
-`alerte_texte: Rappel : Jours Blancs commencent demain`. Modèle : l'événement du 2026-09-24.
+jeûner toute l'année. » AL-BUKHARI`, `alerte: veille 09:00`,
+`alerte_texte: Rappel : Jours Blancs commencent demain`. Modèle : l'événement du 2026-12-22.
 Dates : https://www.guide-islam.com/fr/calendrier-jours-blancs/ (approximatives, 13-14-15 du mois hégirien).
 
 ## Format des titres (obligatoire)

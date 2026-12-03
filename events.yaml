@@ -89,57 +89,57 @@ evenements:
   categorie: Les Noms d'Allah
   debut: 2026-12-07 22:30
   fin: 2026-12-07 23:30
-  alerte: veille 18:00
-  dtstamp: 20261125T111838Z
+  alerte: 1j avant
+  dtstamp: 20261203T150837Z
 - id: evt-20261214-programme@etudes.local
   titre: 'Tadabbur : Sourate Al-Ma''idah'
   categorie: Tadabbur Coran
   debut: 2026-12-14 22:30
   fin: 2026-12-14 23:30
-  alerte: veille 18:00
-  dtstamp: 20261125T111838Z
+  alerte: 1j avant
+  dtstamp: 20261203T150837Z
 - id: evt-20261221-programme@etudes.local
   titre: 'Noms d''Allah : Al-Muhaymin, Al-''Aziz, Al-Jabbar, Al-Mutakabbir'
   categorie: Les Noms d'Allah
   debut: 2026-12-21 22:30
   fin: 2026-12-21 23:30
-  alerte: veille 18:00
-  dtstamp: 20261125T111838Z
+  alerte: 1j avant
+  dtstamp: 20261203T150837Z
 - id: evt-20261228-programme@etudes.local
   titre: 'Les 10 Promis : ''Omar Ibn Al-Khattab'
   categorie: Les 10 Promis au paradis
   debut: 2026-12-28 22:30
   fin: 2026-12-28 23:30
-  alerte: veille 18:00
-  dtstamp: 20261125T111838Z
+  alerte: 1j avant
+  dtstamp: 20261203T150837Z
 - id: evt-20270104-programme@etudes.local
   titre: 'Noms d''Allah : Al-Khaliq, Al-Bari'', Al-Musawwir'
   categorie: Les Noms d'Allah
   debut: 2027-01-04 22:30
   fin: 2027-01-04 23:30
-  alerte: veille 18:00
-  dtstamp: 20261125T111838Z
+  alerte: 1j avant
+  dtstamp: 20261203T150837Z
 - id: evt-20270111-programme@etudes.local
   titre: 'Tadabbur : Sourate Al-An''am'
   categorie: Tadabbur Coran
   debut: 2027-01-11 22:30
   fin: 2027-01-11 23:30
-  alerte: veille 18:00
-  dtstamp: 20261125T111838Z
+  alerte: 1j avant
+  dtstamp: 20261203T150837Z
 - id: evt-20270118-programme@etudes.local
   titre: 'Noms d''Allah : Al-Ghaffar, Al-Qahhar'
   categorie: Les Noms d'Allah
   debut: 2027-01-18 22:30
   fin: 2027-01-18 23:30
-  alerte: veille 18:00
-  dtstamp: 20261125T111838Z
+  alerte: 1j avant
+  dtstamp: 20261203T150837Z
 - id: evt-20270125-programme@etudes.local
   titre: 'Les 10 Promis : ''Ali Ibn Abi Talib'
   categorie: Les 10 Promis au paradis
   debut: 2027-01-25 22:30
   fin: 2027-01-25 23:30
-  alerte: veille 18:00
-  dtstamp: 20261125T111838Z
+  alerte: 1j avant
+  dtstamp: 20261203T150837Z
 - id: evt-20260924-jours-blancs@etudes.local
   titre: 'Jours Blancs : Jeûnez !'
   categorie: Jours Blancs
@@ -228,8 +228,8 @@ evenements:
   lieu: Chez Wissem
   debut: '2026-12-04 21:30'
   fin: '2026-12-04 23:59'
-  alerte: jour_meme 09:00
-  dtstamp: 20261125T132208Z
+  alerte: 2h avant
+  dtstamp: 20261203T150837Z
 - id: evt-20261211-presentation-projets@etudes.local
   titre: 'Réunion Projet : Présentation des projets & Ateliers croisés'
   categorie: Réunion Projet
@@ -255,9 +255,9 @@ evenements:
   du: '2026-12-22'
   au: '2026-12-24'
   description: « Jeûner trois jours de chaque mois équivaut à jeûner toute l'année. » AL-BUKHARI
-  alerte: veille 15:00
+  alerte: veille 09:00
   alerte_texte: 'Rappel : Jours Blancs commencent demain'
-  dtstamp: 20261124T124058Z
+  dtstamp: 20261203T150837Z
 - id: evt-20270121-jours-blancs@etudes.local
   titre: 'Jours Blancs : Jeûnez !'
   categorie: Jours Blancs
@@ -265,9 +265,9 @@ evenements:
   du: '2027-01-21'
   au: '2027-01-23'
   description: « Jeûner trois jours de chaque mois équivaut à jeûner toute l'année. » AL-BUKHARI
-  alerte: veille 15:00
+  alerte: veille 09:00
   alerte_texte: 'Rappel : Jours Blancs commencent demain'
-  dtstamp: 20261124T124058Z
+  dtstamp: 20261203T150837Z
 - id: evt-20270220-jours-blancs@etudes.local
   titre: 'Jours Blancs : Jeûnez !'
   categorie: Jours Blancs
@@ -275,9 +275,9 @@ evenements:
   du: '2027-02-20'
   au: '2027-02-22'
   description: « Jeûner trois jours de chaque mois équivaut à jeûner toute l'année. » AL-BUKHARI
-  alerte: veille 15:00
+  alerte: veille 09:00
   alerte_texte: 'Rappel : Jours Blancs commencent demain'
-  dtstamp: 20261124T124058Z
+  dtstamp: 20261203T150837Z
 - id: evt-20270321-jours-blancs@etudes.local
   titre: 'Jours Blancs : Jeûnez !'
   categorie: Jours Blancs
@@ -285,9 +285,9 @@ evenements:
   du: '2027-03-21'
   au: '2027-03-23'
   description: « Jeûner trois jours de chaque mois équivaut à jeûner toute l'année. » AL-BUKHARI
-  alerte: veille 15:00
+  alerte: veille 09:00
   alerte_texte: 'Rappel : Jours Blancs commencent demain'
-  dtstamp: 20261124T124058Z
+  dtstamp: 20261203T150837Z
 - id: evt-20270420-jours-blancs@etudes.local
   titre: 'Jours Blancs : Jeûnez !'
   categorie: Jours Blancs
@@ -295,9 +295,9 @@ evenements:
   du: '2027-04-20'
   au: '2027-04-22'
   description: « Jeûner trois jours de chaque mois équivaut à jeûner toute l'année. » AL-BUKHARI
-  alerte: veille 15:00
+  alerte: veille 09:00
   alerte_texte: 'Rappel : Jours Blancs commencent demain'
-  dtstamp: 20261124T124058Z
+  dtstamp: 20261203T150837Z
 - id: evt-20270519-jours-blancs@etudes.local
   titre: 'Jours Blancs : Jeûnez !'
   categorie: Jours Blancs
@@ -305,9 +305,9 @@ evenements:
   du: '2027-05-19'
   au: '2027-05-21'
   description: « Jeûner trois jours de chaque mois équivaut à jeûner toute l'année. » AL-BUKHARI
-  alerte: veille 15:00
+  alerte: veille 09:00
   alerte_texte: 'Rappel : Jours Blancs commencent demain'
-  dtstamp: 20261124T124058Z
+  dtstamp: 20261203T150837Z
 - id: evt-20270618-jours-blancs@etudes.local
   titre: 'Jours Blancs : Jeûnez !'
   categorie: Jours Blancs
@@ -315,9 +315,9 @@ evenements:
   du: '2027-06-18'
   au: '2027-06-20'
   description: « Jeûner trois jours de chaque mois équivaut à jeûner toute l'année. » AL-BUKHARI
-  alerte: veille 15:00
+  alerte: veille 09:00
   alerte_texte: 'Rappel : Jours Blancs commencent demain'
-  dtstamp: 20261124T124058Z
+  dtstamp: 20261203T150837Z
 - id: evt-20270717-jours-blancs@etudes.local
   titre: 'Jours Blancs : Jeûnez !'
   categorie: Jours Blancs
@@ -325,9 +325,9 @@ evenements:
   du: '2027-07-17'
   au: '2027-07-19'
   description: « Jeûner trois jours de chaque mois équivaut à jeûner toute l'année. » AL-BUKHARI
-  alerte: veille 15:00
+  alerte: veille 09:00
   alerte_texte: 'Rappel : Jours Blancs commencent demain'
-  dtstamp: 20261124T124058Z
+  dtstamp: 20261203T150837Z
 - id: evt-20270815-jours-blancs@etudes.local
   titre: 'Jours Blancs : Jeûnez !'
   categorie: Jours Blancs
@@ -335,9 +335,9 @@ evenements:
   du: '2027-08-15'
   au: '2027-08-17'
   description: « Jeûner trois jours de chaque mois équivaut à jeûner toute l'année. » AL-BUKHARI
-  alerte: veille 15:00
+  alerte: veille 09:00
   alerte_texte: 'Rappel : Jours Blancs commencent demain'
-  dtstamp: 20261124T124058Z
+  dtstamp: 20261203T150837Z
 - id: evt-20270914-jours-blancs@etudes.local
   titre: 'Jours Blancs : Jeûnez !'
   categorie: Jours Blancs
@@ -345,9 +345,9 @@ evenements:
   du: '2027-09-14'
   au: '2027-09-16'
   description: « Jeûner trois jours de chaque mois équivaut à jeûner toute l'année. » AL-BUKHARI
-  alerte: veille 15:00
+  alerte: veille 09:00
   alerte_texte: 'Rappel : Jours Blancs commencent demain'
-  dtstamp: 20261124T124058Z
+  dtstamp: 20261203T150837Z
 - id: evt-20271013-jours-blancs@etudes.local
   titre: 'Jours Blancs : Jeûnez !'
   categorie: Jours Blancs
@@ -355,9 +355,9 @@ evenements:
   du: '2027-10-13'
   au: '2027-10-15'
   description: « Jeûner trois jours de chaque mois équivaut à jeûner toute l'année. » AL-BUKHARI
-  alerte: veille 15:00
+  alerte: veille 09:00
   alerte_texte: 'Rappel : Jours Blancs commencent demain'
-  dtstamp: 20261124T124058Z
+  dtstamp: 20261203T150837Z
 - id: evt-20271112-jours-blancs@etudes.local
   titre: 'Jours Blancs : Jeûnez !'
   categorie: Jours Blancs
@@ -365,9 +365,9 @@ evenements:
   du: '2027-11-12'
   au: '2027-11-14'
   description: « Jeûner trois jours de chaque mois équivaut à jeûner toute l'année. » AL-BUKHARI
-  alerte: veille 15:00
+  alerte: veille 09:00
   alerte_texte: 'Rappel : Jours Blancs commencent demain'
-  dtstamp: 20261124T124058Z
+  dtstamp: 20261203T150837Z
 - id: evt-20271211-jours-blancs@etudes.local
   titre: 'Jours Blancs : Jeûnez !'
   categorie: Jours Blancs
@@ -375,6 +375,6 @@ evenements:
   du: '2027-12-11'
   au: '2027-12-13'
   description: « Jeûner trois jours de chaque mois équivaut à jeûner toute l'année. » AL-BUKHARI
-  alerte: veille 15:00
+  alerte: veille 09:00
   alerte_texte: 'Rappel : Jours Blancs commencent demain'
-  dtstamp: 20261124T124058Z
+  dtstamp: 20261203T150837Z
