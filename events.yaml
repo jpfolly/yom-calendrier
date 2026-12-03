@@ -228,16 +228,16 @@ evenements:
   lieu: Chez Wissem
   debut: '2026-12-04 21:30'
   fin: '2026-12-04 23:59'
-  alerte: 2h avant
-  dtstamp: 20261203T150837Z
+  alerte: 1j avant
+  dtstamp: 20261203T151456Z
 - id: evt-20261211-presentation-projets@etudes.local
   titre: 'Réunion Projet : Présentation des projets & Ateliers croisés'
   categorie: Réunion Projet
   lieu: Mosquée
   debut: '2026-12-11 21:00'
   fin: '2026-12-11 23:59'
-  alerte: '2026-12-07 09:00'
-  dtstamp: 20261125T132208Z
+  alerte: 7j avant
+  dtstamp: 20261203T151456Z
 - id: evt-20261123-jours-blancs@etudes.local
   titre: 'Jours Blancs : Jeûnez !'
   categorie: Jours Blancs
