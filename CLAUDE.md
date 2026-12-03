@@ -36,6 +36,10 @@ uv run --no-project --python 3.12 --with icalendar --with pyyaml --with pytest p
 # Journée entière : journee_entiere: true, du: 'AAAA-MM-JJ', au: 'AAAA-MM-JJ' (dernier jour INCLUS),
 # l'alerte se calcule depuis 00:00 heure de Paris du premier jour.
 ```
+Alertes proposées par la boîte (choix d'iOS), à recopier telles quelles :
+- avec horaire : `0min avant` (à l'heure), `5min`, `10min`, `15min`, `30min`, `1h`, `2h`, `1j`, `2j`, `7j avant` ;
+- journée entière : `jour_meme 09:00`, `veille 09:00`, `2j avant 09:00`, `7j avant 09:00`.
+
 build.py convertit l'alerte en TRIGGER relatif en heures/minutes uniquement (ex. `-PT26H`,
 `PT9H`), en tenant compte de l'heure d'été. Jamais de TRIGGER absolu ni avec jours : les
 alertes ne sonnaient pas sur iPhone.

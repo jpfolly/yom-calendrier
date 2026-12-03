@@ -65,8 +65,18 @@ def fold(line):
     return b"\r\n ".join(out).decode("utf-8")
 
 
-def parse_alert(alerte, start_day):
-    """'veille HH:MM' | 'jour_meme HH:MM' | 'AAAA-MM-JJ HH:MM' -> datetime Paris."""
+def parse_alert(alerte, start):
+    """'30min|2h|1j avant' | '7j avant HH:MM' | 'veille HH:MM' | 'jour_meme HH:MM'
+    | 'AAAA-MM-JJ HH:MM' -> datetime."""
+    start_day = start.date()
+    m = re.fullmatch(r"(\d+)\s*(min|h|j) avant", alerte.strip())
+    if m:  # durée réelle avant le début (choix iOS), calculée en UTC
+        unit = {"min": "minutes", "h": "hours", "j": "days"}[m[2]]
+        return start.astimezone(timezone.utc) - timedelta(**{unit: int(m[1])})
+    m = re.fullmatch(r"(\d+)j avant (\d{1,2}):(\d{2})", alerte.strip())
+    if m:
+        day = start_day - timedelta(days=int(m[1]))
+        return datetime.combine(day, time(int(m[2]), int(m[3])), PARIS)
     m = re.fullmatch(r"(veille|jour_meme)\s+(\d{1,2}):(\d{2})", alerte.strip())
     if m:
         day = start_day - timedelta(days=1) if m[1] == "veille" else start_day
@@ -116,7 +126,7 @@ def event_lines(ev):
     for alerte in [alertes] if isinstance(alertes, str) else alertes:  # une ou plusieurs
         # différence en temps réel (UTC) : tient compte du passage heure d'été/hiver
         # (même tzinfo => Python soustrait en heure murale, d'où le passage par UTC)
-        trigger = (parse_alert(alerte, start.date()).astimezone(timezone.utc)
+        trigger = (parse_alert(alerte, start).astimezone(timezone.utc)
                    - start.astimezone(timezone.utc))
         texte = ev.get("alerte_texte") or f"Rappel : {titre}"
         lines += ["BEGIN:VALARM", "ACTION:DISPLAY", f"DESCRIPTION:{escape(texte)}",

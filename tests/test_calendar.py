@@ -90,6 +90,17 @@ def test_several_alerts():
     assert "TRIGGER:-PT27H" in lines and "TRIGGER:-PT108H" in lines
 
 
+@pytest.mark.parametrize("alerte,trigger", [
+    ("0min avant", "PT0S"), ("5min avant", "-PT5M"), ("2h avant", "-PT2H"),
+    ("1j avant", "-PT24H"), ("7j avant", "-PT168H"),
+    ("2j avant 09:00", "-PT59H30M"),
+])
+def test_ios_alerts(alerte, trigger):
+    ev = {"id": "x", "titre": "t", "debut": "2026-12-11 20:30", "fin": "2026-12-11 21:30",
+          "alerte": alerte, "dtstamp": "20260101T000000Z"}
+    assert f"TRIGGER:{trigger}" in build.event_lines(ev)
+
+
 def test_lieu_becomes_location():
     ev = {"id": "x", "titre": "t", "debut": "2026-10-26 20:00", "fin": "2026-10-26 21:00",
           "lieu": "Mosquée, 12 rue de l'Exemple; Paris", "dtstamp": "20260101T000000Z"}
