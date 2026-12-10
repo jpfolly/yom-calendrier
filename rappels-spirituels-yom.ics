@@ -769,4 +769,24 @@ DESCRIPTION:Rappel : Séminaire Jeunesse : Cheikh Kadjoura
 TRIGGER:-PT39H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:evt-20261219-rencontre-mensuelle@etudes.local
+DTSTAMP:20261210T230554Z
+DTSTART;TZID=Europe/Paris:20261219T190000
+DTEND;TZID=Europe/Paris:20261219T213000
+SUMMARY:Rencontre Mensuelle : La vie du Musulman : une servitude permanente
+DESCRIPTION:Imam Noureddine Kherbouche\n19:00 : Salat al-Icha suivie du qiy
+ am avec l'Imam Mostafa Akiki\n19:30 : Conférence\n20:15 : Dîner fraterne
+ l
+LOCATION:Centre As'salam de Sannois
+CATEGORIES:Rencontre mensuelle
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rappel : Rencontre Mensuelle : La vie du Musulman : une servitu
+ de permanente
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

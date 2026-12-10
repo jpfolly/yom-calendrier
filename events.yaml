@@ -386,3 +386,16 @@ evenements:
   au: '2026-12-27'
   alerte: 2j avant 09:00
   dtstamp: 20261210T230133Z
+- id: evt-20261219-rencontre-mensuelle@etudes.local
+  titre: 'Rencontre Mensuelle : La vie du Musulman : une servitude permanente'
+  categorie: Rencontre mensuelle
+  lieu: Centre As'salam de Sannois
+  debut: '2026-12-19 19:00'
+  fin: '2026-12-19 21:30'
+  description: |-
+    Imam Noureddine Kherbouche
+    19:00 : Salat al-Icha suivie du qiyam avec l'Imam Mostafa Akiki
+    19:30 : Conférence
+    20:15 : Dîner fraternel
+  alerte: 1j avant
+  dtstamp: 20261210T230554Z
