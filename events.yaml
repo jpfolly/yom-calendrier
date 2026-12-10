@@ -378,3 +378,11 @@ evenements:
   alerte: veille 09:00
   alerte_texte: 'Rappel : Jours Blancs commencent demain'
   dtstamp: 20261203T150837Z
+- id: evt-20261227-seminaire-jeunesse@etudes.local
+  titre: 'Séminaire Jeunesse : Cheikh Kadjoura'
+  categorie: Séminaire Jeunesse
+  journee_entiere: true
+  du: '2026-12-27'
+  au: '2026-12-27'
+  alerte: 2j avant 09:00
+  dtstamp: 20261210T230133Z
