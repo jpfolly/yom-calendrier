@@ -382,10 +382,10 @@ evenements:
   titre: 'Séminaire Jeunesse : Cheikh Kadjoura'
   categorie: Séminaire Jeunesse
   journee_entiere: true
-  du: '2026-12-27'
-  au: '2026-12-27'
+  du: '2027-01-03'
+  au: '2027-01-03'
   alerte: 2j avant 09:00
-  dtstamp: 20261210T230133Z
+  dtstamp: 20261222T173532Z
 - id: evt-20261219-rencontre-mensuelle@etudes.local
   titre: 'Rencontre Mensuelle : La vie du Musulman : une servitude permanente'
   categorie: Rencontre mensuelle
